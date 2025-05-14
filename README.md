@@ -1,2 +1,2 @@
 # nostraluna
-A responsive, lightweight marketing agency website built from scratch using HTML, CSS, and JavaScript. This site serves as a clean and modern digital presence for promoting services, showcasing case studies, and enabling client contact.
+The official website for NostraLuna, a full-service marketing agency specializing in digital strategy, branding, and creative campaigns.
