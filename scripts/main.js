@@ -1,4 +1,4 @@
-
+// this highlights the current section/page on the nav bar TODO: check deprecated element
 document.addEventListener("DOMContentLoaded", () => {
     const sections = document.querySelectorAll("section");
     const navLinks = document.querySelectorAll("nav a");
