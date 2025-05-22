@@ -22,3 +22,25 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
   
+// reduces entries to history
+  document.addEventListener("DOMContentLoaded", function () {
+    const navLinks = document.querySelectorAll("nav a");
+  
+    navLinks.forEach(link => {
+      link.addEventListener("click", function (event) {
+        event.preventDefault(); // Prevent default anchor behavior
+  
+        const targetId = this.getAttribute("href").substring(1);
+        const targetElement = document.getElementById(targetId);
+  
+        if (targetElement) {
+          // Smooth scroll to the section
+          targetElement.scrollIntoView({ behavior: "smooth" });
+  
+          // Replace the current state without changing URL or adding to history
+          history.replaceState(null, "", "#"); // Optional: clear any hash
+        }
+      });
+    });
+  });
+  
