@@ -1,6 +1,51 @@
+html {
+  scroll-behavior: smooth; 
+}
 body {
-    font-family: Arial, sans-serif;
-    padding: 2rem;
-    background-color: #f8f8f8;
-  }
-  
+    margin: 0;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  background: #1b4036;
+  color: white;
+  padding: 1em 0;
+  z-index: 1000;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+nav a {
+  /* this element is for the written list of pages in the navbar, which why it is a and not li */
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: "Tangerine", cursive;
+}
+nav a.active {
+  color: #FFD700; /* Gold, looks luxurious */
+  border-bottom: 2px solid #FFD700;
+}
+
+
+section {
+  padding: 100px 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
