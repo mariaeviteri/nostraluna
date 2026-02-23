@@ -1,39 +1,37 @@
-html {
-  scroll-behavior: smooth; 
-}
 body {
-    margin: 0;
-    line-height: 1.6;
-    background-color: #ffffff;
+  margin: 0;
+  line-height: 1.6;
+  background-color: #1b4036;
+  color: white;
+    
 }
 
 header {
   position: fixed;
   width: 100%;
-  background: #1b4036;
-  color: white;
   padding: 1em 0;
-  z-index: 1000;
+  background-color: rgba(0,50,40,1);
 }
 nav ul {
   display: flex;
   justify-content: center;
-  gap: 2em;
+  gap: 5.5em;
   list-style: none;
   padding: 0;
   margin: 0;
 }
 nav a {
-  /* this element is for the written list of pages in the navbar, which why it is a and not li */
   color: white;
   text-decoration: none;
-  font-weight: bold;
-  font-size: 1.5rem;
+  font-size: 2rem;
   font-family: "Tangerine", cursive;
 }
+nav a img {
+  width: 100px;
+}
 nav a.active {
-  color: #FFD700; /* Gold, looks luxurious */
-  border-bottom: 2px solid #FFD700;
+  color: #D6B588; 
+  border-bottom: 2px solid #D6B588;
 }
 
 
@@ -42,10 +40,10 @@ section {
   min-height: 100vh;
   box-sizing: border-box;
 }
+h1 {
+  text-align: center;
+}
 
 footer {
-  background: #111;
-  color: white;
   text-align: center;
-  padding: 1em;
 }

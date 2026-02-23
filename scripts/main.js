@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
       let current = "";
   
       sections.forEach(section => {
-        const sectionTop = section.offsetTop - 100; // adjust offset for fixed header
+        const sectionTop = section.offsetTop - 100; 
         if (pageYOffset >= sectionTop) {
           current = section.getAttribute("id");
         }
