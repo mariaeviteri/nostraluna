@@ -1,97 +1,210 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NostraLuna Marketing</title>
+  <title>NostraLuna | Branding & Production</title>
+  <meta name="description" content="NostraLuna — Brand & Digital Experts. +10 años creando marcas: estrategia, branding, diseño, producción audiovisual y web.">
+  <link rel="icon" type="image/png" href="logos/nostraluna_logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
 
   <header>
     <nav>
-      <ul>
-        <!-- <li><a href="#landing-page"> <img src = "logos/nostraluna_logo.png"></a></li> -->
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#testimonials">Testimonials</a></li>
-        <li><a href="#contact">Contact Us</a></li>
+      <a href="#landing-page" class="brand">NostraLuna</a>
+
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul id="nav-links">
+        <li><a href="#about" data-i18n="nav.about">Nosotros</a></li>
+        <li><a href="#services" data-i18n="nav.services">Servicios</a></li>
+        <li><a href="#portfolio" data-i18n="nav.portfolio">Portafolio</a></li>
+        <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonios</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
       </ul>
+
+      <button class="lang-toggle" type="button" aria-label="Switch language">
+        <span data-lang="es">ES</span> / <span data-lang="en">EN</span>
+      </button>
     </nav>
   </header>
 
-
-
   <main>
     <section id="landing-page">
-      <h1>Welcome to NostraLuna</h1>
-      <p>Landing page elements. Your vision. Our strategy.</p>
+      <div class="hero-logo">
+        <img src="logos/nostraluna_logo.png" alt="NostraLuna — Brand & Digital Experts">
+      </div>
+      <div class="hero-text">
+        <h1 data-i18n="hero.title">Hacemos realidad tus ideas</h1>
+        <p class="tagline" data-i18n="hero.tagline">Tu visión. Nuestra estrategia.</p>
+        <p data-i18n="hero.body">Más de 10 años creando marcas, desde cero hasta su posicionamiento.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn" data-i18n="hero.cta">Empecemos tu proyecto</a>
+          <a href="#services" class="btn btn-outline" data-i18n="hero.cta2">Ver servicios</a>
+        </div>
+      </div>
     </section>
 
     <section id="about">
-      <h1>About Us</h1>
-      <p>[Your story, mission, team intro/bio]</p>
+      <h1 data-i18n="about.title">Nosotros</h1>
+      <div class="content">
+        <p data-i18n="about.p1">NostraLuna es una agencia de branding y producción con más de 10 años de experiencia creando marcas. Acompañamos a emprendedores y empresas en cada etapa: desde la primera idea hasta el posicionamiento de su marca en el mercado.</p>
+        <p data-i18n="about.p2">Unimos estrategia, diseño y producción audiovisual bajo un mismo techo, para que tu marca cuente una historia coherente en cada punto de contacto.</p>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-number">+10</span>
+            <span class="stat-label" data-i18n="about.stat1">años creando marcas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">360°</span>
+            <span class="stat-label" data-i18n="about.stat2">de la idea al posicionamiento</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">ES · EN</span>
+            <span class="stat-label" data-i18n="about.stat3">servicio bilingüe</span>
+          </div>
+        </div>
+
+        <h2 data-i18n="about.missionTitle">Nuestra misión</h2>
+        <p data-i18n="about.mission">Ayudar a cada marca a encontrar su voz y a llegar más lejos, con estrategia clara y creatividad que conecta.</p>
+      </div>
     </section>
 
     <section id="services">
-      <h1>Our Services</h1>
-      <p>[List of services offered: Branding, Web Dev, Diseño y Publicidad, Producion Visual: Fotografia Publicitaria o corporativa, Fotografia de Producto, Producion de video. Advising/consulting]</p>
+      <h1 data-i18n="services.title">Nuestros Servicios</h1>
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="services.branding.title">Branding</h3>
+          <p data-i18n="services.branding.body">Identidad de marca, logotipo, paleta de colores, tipografía y manual de marca.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="services.strategy.title">Estrategia</h3>
+          <p data-i18n="services.strategy.body">Asesoría y consultoría: posicionamiento, público objetivo y plan de comunicación.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="services.design.title">Diseño y Publicidad</h3>
+          <p data-i18n="services.design.body">Piezas para redes sociales, campañas, material impreso y publicidad digital.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="services.photo.title">Fotografía</h3>
+          <p data-i18n="services.photo.body">Fotografía publicitaria, corporativa y de producto que eleva tu marca.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="services.video.title">Producción de Video</h3>
+          <p data-i18n="services.video.body">Reels, videos promocionales y contenido audiovisual de principio a fin.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="services.web.title">Desarrollo Web</h3>
+          <p data-i18n="services.web.body">Sitios web modernos, rápidos y adaptados a móviles que representan tu marca.</p>
+        </article>
+      </div>
     </section>
 
     <section id="portfolio">
-      <h1>Portfolio</h1>
-      <p>[Marcas, Video & fotography]</p>
+      <h1 data-i18n="portfolio.title">Portafolio</h1>
+      <p class="section-intro" data-i18n="portfolio.intro">Algunas áreas de nuestro trabajo. Mira más proyectos en nuestro Instagram.</p>
+      <div class="cards portfolio-grid">
+        <a class="card portfolio-item" href="https://instagram.com/nostraluna" target="_blank" rel="noopener">
+          <span class="portfolio-icon">✦</span>
+          <h3 data-i18n="portfolio.brands.title">Marcas</h3>
+          <p data-i18n="portfolio.brands.body">Identidades creadas desde cero para emprendedores y empresas.</p>
+        </a>
+        <a class="card portfolio-item" href="https://instagram.com/nostraluna" target="_blank" rel="noopener">
+          <span class="portfolio-icon">◐</span>
+          <h3 data-i18n="portfolio.photo.title">Fotografía</h3>
+          <p data-i18n="portfolio.photo.body">Sesiones de producto, corporativas y artísticas.</p>
+        </a>
+        <a class="card portfolio-item" href="https://instagram.com/nostraluna" target="_blank" rel="noopener">
+          <span class="portfolio-icon">▶</span>
+          <h3 data-i18n="portfolio.video.title">Video</h3>
+          <p data-i18n="portfolio.video.body">Reels y producción audiovisual para redes y campañas.</p>
+        </a>
+      </div>
+      <div class="center">
+        <a href="https://instagram.com/nostraluna" target="_blank" rel="noopener" class="btn" data-i18n="portfolio.cta">Ver más en Instagram</a>
+      </div>
     </section>
 
     <section id="testimonials">
-      <h1>Testimonials</h1>
-      <blockquote>
-        “NostraLuna boosted our leads by 300%! Absolutely thrilled.” – Happy Client
-      </blockquote>
+      <h1 data-i18n="testimonials.title">Testimonios</h1>
+      <!-- TODO: replace these with real client testimonials (text + name) in scripts/main.js translations -->
+      <div class="cards">
+        <blockquote class="card">
+          <p data-i18n="testimonials.t1">“NostraLuna entendió nuestra visión desde el primer día. Nuestra marca por fin se siente como nosotros.”</p>
+          <cite data-i18n="testimonials.t1name">— Cliente, Emprendimiento local</cite>
+        </blockquote>
+        <blockquote class="card">
+          <p data-i18n="testimonials.t2">“Las fotos y videos de nuestros productos cambiaron por completo nuestras redes sociales.”</p>
+          <cite data-i18n="testimonials.t2name">— Cliente, Marca de productos</cite>
+        </blockquote>
+        <blockquote class="card">
+          <p data-i18n="testimonials.t3">“Un equipo creativo, organizado y muy cercano. Totalmente recomendado.”</p>
+          <cite data-i18n="testimonials.t3name">— Cliente, Servicios profesionales</cite>
+        </blockquote>
+      </div>
     </section>
 
     <section id="contact">
-      <h1>Contact Us</h1>
-    
-      <div class="contact-info">
-        <p><strong>Correo Electrónico:</strong> <a href="mailto:infonostraluna@gmail.com">infonostraluna@gmail.com</a></p>
-        <p><strong>Teléfono:</strong> <a href="tel:+12034490925">203-449-0925</a></p>
-        <p><strong>Ubicación:</strong> United States</p>
-        <p><strong>Instagram:</strong> <a href="https://instagram.com/nostraluna" target="_blank">@nostraluna</a></p>
-        <p><strong>Facebook:</strong> <a href="https://facebook.com/nostraluna" target="_blank">@nostraluna</a></p>
-      </div>
-    
-      <h3>Formulario Nuevos Clientes</h3>
-      <form>
-        <label for="name">Nombre:</label><br />
-        <input type="text" id="name" name="name" required /><br />
-    
-        <label for="email">Email:</label><br />
-        <input type="email" id="email" name="email" required /><br />
-    
-        <label for="message">Mensaje:</label><br />
-        <textarea id="message" name="message" required></textarea><br />
-    
-        <label for="project">Tipo de Proyecto:</label><br />
-        <input type="text" id="project" name="project" required /><br />
-    
-        <button type="submit">Enviar</button>
-      </form>
-    </section>
+      <h1 data-i18n="contact.title">Contáctanos</h1>
 
+      <div class="contact-layout">
+        <div class="contact-info">
+          <p data-i18n="contact.intro">¿Tienes una idea? Cuéntanos sobre tu proyecto y te responderemos pronto.</p>
+          <p><strong data-i18n="contact.email">Correo electrónico:</strong> <a href="mailto:infonostraluna@gmail.com">infonostraluna@gmail.com</a></p>
+          <p><strong data-i18n="contact.phone">Teléfono:</strong> <a href="tel:+12034490925">203-449-0925</a></p>
+          <p><strong data-i18n="contact.location">Ubicación:</strong> <span data-i18n="contact.locationValue">Estados Unidos</span></p>
+          <p><strong>Instagram:</strong> <a href="https://instagram.com/nostraluna" target="_blank" rel="noopener">@nostraluna</a></p>
+          <p><strong>Facebook:</strong> <a href="https://facebook.com/nostraluna" target="_blank" rel="noopener">@nostraluna</a></p>
+        </div>
+
+        <form id="contact-form" class="card">
+          <h3 data-i18n="form.title">Formulario Nuevos Clientes</h3>
+
+          <label for="name" data-i18n="form.name">Nombre</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email" data-i18n="form.email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="project" data-i18n="form.project">Tipo de proyecto</label>
+          <select id="project" name="project" required>
+            <option value="" data-i18n="form.select">Selecciona una opción</option>
+            <option value="branding" data-i18n="services.branding.title">Branding</option>
+            <option value="strategy" data-i18n="services.strategy.title">Estrategia</option>
+            <option value="design" data-i18n="services.design.title">Diseño y Publicidad</option>
+            <option value="photo" data-i18n="services.photo.title">Fotografía</option>
+            <option value="video" data-i18n="services.video.title">Producción de Video</option>
+            <option value="web" data-i18n="services.web.title">Desarrollo Web</option>
+            <option value="other" data-i18n="form.other">Otro</option>
+          </select>
+
+          <label for="message" data-i18n="form.message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn" data-i18n="form.submit">Enviar</button>
+          <p class="form-note" data-i18n="form.note">Al enviar se abrirá tu aplicación de correo con el mensaje listo.</p>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <p>&copy; 2025 NostraLuna Marketing Agency</p>
+    <p>&copy; <span id="year">2025</span> NostraLuna · <span data-i18n="footer.tagline">Brand & Digital Experts</span></p>
+    <p class="footer-links">
+      <a href="https://instagram.com/nostraluna" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://facebook.com/nostraluna" target="_blank" rel="noopener">Facebook</a> ·
+      <a href="mailto:infonostraluna@gmail.com">Email</a>
+    </p>
   </footer>
 
   <script src="scripts/main.js"></script>
-
-
 </body>
 </html>
